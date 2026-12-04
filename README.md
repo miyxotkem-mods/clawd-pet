@@ -9,7 +9,7 @@ A pixel Clawd pet for Claude Code. It lives in a small bar above the prompt: it 
 At the prompt of a Claude Code terminal session:
 
 ```
-/plugin install clawd-pet --marketplace miyxotkem/clawd-pet
+/plugin install clawd-pet --marketplace miyxotkem-mods/clawd-pet
 ```
 
 Answer `y` to add the marketplace, then pick a scope (user scope loads it in every session).
@@ -17,10 +17,10 @@ Answer `y` to add the marketplace, then pick a scope (user scope loads it in eve
 From a shell:
 
 ```bash
-claude plugin install clawd-pet --marketplace miyxotkem/clawd-pet
+claude plugin install clawd-pet --marketplace miyxotkem-mods/clawd-pet
 ```
 
-In the Claude desktop app, where `/plugin` does not run: click **+** next to the prompt box, then **Plugins**, **Add marketplace** with `miyxotkem/clawd-pet`, then **Add plugin**.
+In the Claude desktop app, where `/plugin` does not run: click **+** next to the prompt box, then **Plugins**, **Add marketplace** with `miyxotkem-mods/clawd-pet`, then **Add plugin**.
 
 ## What it does
 
