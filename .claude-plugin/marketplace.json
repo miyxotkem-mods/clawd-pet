@@ -1,5 +1,7 @@
 {
   "name": "clawd-pet",
-  "owner": { "name": "miyxotkem" },
-  "plugins": [{ "name": "clawd-pet", "source": "./" }]
+  "owner": { "name": "miyxotkem-mods" },
+  "plugins": [
+    { "name": "clawd-pet", "source": "./", "description": "A pixel Claude crab above the prompt: walks, talks, reacts to Claude's work, and can be dragged, thrown and stunned" }
+  ]
 }
